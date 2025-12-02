@@ -1,0 +1,194 @@
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: hsl(0, 0%, 0%);
+}
+
+.display{
+ display:flex;
+ flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap:30px;
+
+
+
+}
+ol{
+ margin-top:50px;
+  list-style:none;
+  padding: 0;
+
+
+}
+.rules{
+  color:white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  margin-bottom:10px;
+}
+
+
+.BtnStyle{
+
+color:rgb(255, 255, 255);
+background-color: rgb(12, 10, 81);
+
+    padding: 0px;
+font-weight:bold;
+display:flex;
+justify-content: center;
+align-items: center;
+
+width:70px;
+height:25px;
+padding-top:3px;
+border-radius:4px;
+
+border: 1px solid white;
+box-shadow: 0 0 4px rgb(237, 237, 235);
+ text-align: center;
+ margin-bottom: 30px;
+ margin-top: 30px;
+}
+.game-container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+    height: 150vh;
+}
+h1{
+  font-weight: bold;
+  color:white;
+  text-shadow: 0 0 2px white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 30px;
+margin-top: 100px;
+}
+
+
+#scoreboard{
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height:30px;
+  width:250px;
+  color:rgb(255, 255, 255);
+  font-size: 20px;
+  font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  background-color: hsl(219, 100%, 50%);
+  box-shadow: 0 0 4px rgb(237, 237, 235);
+  
+
+  border:1px solid white;
+  
+  font-size: 1.5rem;
+  border-radius:4px ;
+  box-shadow: 0 0 4px rgb(237, 237, 235);
+  margin-bottom: 10px;
+  
+}
+.StartBtn{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height:30px;
+  width:300px;
+  color:rgb(255, 255, 255);
+  font-size: 20px;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  border:1px solid white;
+  background-color: hsl(219, 100%, 50%);
+  font-size: 1.5rem;
+ 
+  box-shadow: 0 0 4px rgb(237, 237, 235);
+  margin-bottom: 10px;
+  
+}
+
+
+.board-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  height: fit-content;
+  border-radius: 5px;
+ 
+border: 2px solid hsl(243, 19%, 42%);
+background-color:hsla(0, 0%, 100%, 0.9);
+margin:auto;
+
+}
+
+
+
+
+.cell {
+  width: 50px;
+  height: 50px;
+  
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+   cursor: pointer;
+   border: 1px solid hsl(245, 100%, 54%);
+  border-radius:2px;
+  overflow:"hidden";
+  background-color: hsla(229, 22%, 39%, 0.53);
+box-shadow: 0 0 7px rgb(57, 57, 142);
+
+}
+
+
+
+
+.cell.empty{
+   cursor: pointer;
+}
+
+.cell.odd {
+  background-color: hsla(247, 53%, 15%, 1.00);
+}
+
+.cell.safe {
+  background-color:hsl(0, 11%, 7%);
+  cursor: pointer;
+}
+
+.cell.queen {
+  background-color: rgb(12, 10, 81);
+
+  cursor: default;
+}
+.correct {
+  border-color: rgb(0, 17, 255);
+  animation: correct 0.4s ease;
+}
+
+    @keyframes correct {
+  0% { transform: scale(1); box-shadow: 0 0 0px rgb(15, 0, 128); }
+  50% { transform: scale(1.05); box-shadow: 0 0 15px rgb(50, 78, 205); }
+  100% { transform: scale(1); box-shadow: 0 0 0px rgb(0, 0, 128); }
+}
+.cell.wrong {
+  border-color: red;
+  background-color: hsl(0, 92%, 35%,0.5);
+  animation: wrong 0.3s ease;
+} 
+
+@keyframes wrong {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+
+  
+
+
